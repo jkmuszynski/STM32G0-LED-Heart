@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="true"/>
+	<list key="searchhistory">
+		<item value="13"/>
+		<item value="int i=0; i++; i&lt;7"/>
+		<item value="int i=1; i+2; i&lt;13"/>
+		<item value="int i=0; i+2; i&lt;13"/>
+		<item value="int i=0; i++; i&lt;13"/>
+		<item value="int i=0: i++; i&lt;13"/>
+	</list>
+	<list key="replacehistory">
+		<item value="12"/>
+		<item value="int i=1; i&lt;7; i++"/>
+		<item value="int i=1; i&lt;13; i+2"/>
+		<item value="int i=0; i&lt;13; i+2"/>
+		<item value="int i=0; i&lt;13; i++"/>
+	</list>
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="724"/>
+		<item key="DIALOG_Y_ORIGIN" value="392"/>
+	</section>
+</section>
